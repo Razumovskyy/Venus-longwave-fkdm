@@ -1,8 +1,8 @@
 name = "FKDMVenusLW"
 version = "0.1.0"
-author = "Mikhail"
+author = "Mikhail Razumovskiy"
 maintainer = "mrazumovskyy@gmail.com"
-copyright = "Copyright 2025-2026, Boris Fomin and Mikhail Razumovskiy"
+copyright = "Copyright 2025-2026, Mikhail Razumovskiy"
 license = "MIT"
 
 [build]

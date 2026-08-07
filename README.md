@@ -95,7 +95,7 @@ The second command succeeds when the newly calculated final `VIRA.A6` outputs ma
 
 If this parameterization is used in scientific work, please cite:
 
-B. Fomin and M. Razumovskiy, “The flux-fitting $k$-distribution technique: An application to thermal infrared absorption in the atmosphere of Venus”, *Journal of Quantitative Spectroscopy and Radiative Transfer* **358** (2026), 109912. [https://doi.org/10.1016/j.jqsrt.2026.109912](https://doi.org/10.1016/j.jqsrt.2026.109912)
+Fomin, B., and Razumovskiy, M. (2026). “The flux-fitting $k$-distribution technique: An application to thermal infrared absorption in the atmosphere of Venus.” *Journal of Quantitative Spectroscopy and Radiative Transfer*, **358**, 109912. [https://doi.org/10.1016/j.jqsrt.2026.109912](https://doi.org/10.1016/j.jqsrt.2026.109912)
 
 ## License
 
