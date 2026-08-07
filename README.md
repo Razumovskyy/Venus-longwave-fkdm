@@ -91,6 +91,14 @@ The second command succeeds when the newly calculated final `VIRA.A6` outputs ma
 - There is no automated test suite or continuous-integration configuration; the reference-output comparison above is currently only a smoke test.
 - The code is a research driver rather than a stable library API.
 
-## License status
+## Citation
 
-This repository does not currently contain a `LICENSE` file. Public visibility alone does not grant permission to reuse or redistribute the code. An explicit license must be selected before this repository can be treated as a reusable public software package.
+If this parameterization is used in scientific work, please cite:
+
+B. Fomin and M. Razumovskiy, “The flux-fitting $k$-distribution technique: An application to thermal infrared absorption in the atmosphere of Venus”, *Journal of Quantitative Spectroscopy and Radiative Transfer* **358** (2026), 109912. [https://doi.org/10.1016/j.jqsrt.2026.109912](https://doi.org/10.1016/j.jqsrt.2026.109912)
+
+## License
+
+The original code, documentation, and parameterization tables in this repository are available under the [MIT License](LICENSE). The license permits use, modification, redistribution, and integration into other radiative-transfer models, provided that the copyright and license notices are retained.
+
+The MIT License does not change the terms of any third-party atmospheric profiles or source datasets included for reproducibility. Scientific citation of the method is requested separately from the legal permission granted by the license.
