@@ -1,6 +1,5 @@
 name = "FKDMVenusLW"
 version = "0.1.0"
-license = "license"
 author = "Mikhail"
 maintainer = "mrazumovskyy@gmail.com"
 copyright = "Copyright 2025, Mikhail Razumovskiy"
@@ -19,4 +18,3 @@ test = false
 implicit-typing = false
 implicit-external = false
 source-form = "free"
-

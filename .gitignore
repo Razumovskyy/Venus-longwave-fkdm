@@ -1,1 +1,4 @@
 AGENTS.md
+*.mod
+/build/
+/build_dump.toml
